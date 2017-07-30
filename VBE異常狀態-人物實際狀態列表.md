@@ -1,0 +1,40 @@
+#### 
+> 本列表包含VBE歷代（Version α、Version ζ、Type QS）出現之所有異常狀態/人物實際狀態，部分未實裝於QS版，還請注意
+
+## 官方異常狀態
+* ATK+[BUFFN00101]
+* ATK-[BUFFN00102]
+* DEF+[BUFFN00201]
+* DEF-[BUFFN00202]
+* MOV+[BUFFN00301]
+* MOV-[BUFFN00302]
+* 再生[BUFFN00401]
+* 中毒[BUFFN00501]
+* 猛毒[BUFFN00502]
+* 咒縛[BUFFN00601]
+* 封印[BUFFN00701]
+* 麻痺[BUFFN00801]
+* 暈眩[BUFFN00901]
+* 不死[BUFFN01001]
+* 不死II[BUFFN01002]
+* 自壞[BUFFN01101]
+* 操想[BUFFN01102]
+* 狂戰士[BUFFN01201]
+* 恐怖[BUFFN01202]
+* 混沌[BUFFN01301]
+* 聖痕[BUFFN01401]
+* 能力低下[BUFFN01501]
+* 棍術ATK[BUFFN01601]
+* 棍術DEF[BUFFN01602]
+* 詛咒[BUFFN01701]
+* 臨界[BUFFN01801]
+
+## 自創異常狀態
+* 庇護[BUFFS00101]
+* _防禦[BUFFS00201] （20170730：待更新）_
+
+## 官方人物實際狀態
+* 殺戮狀態[UCASN00101]
+
+## 自創人物實際狀態
+(無)
